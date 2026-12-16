@@ -18,7 +18,7 @@ using Java to improve my problem-solving skills.
 | Day | Problem | Topic | Status |
 |-----|---------|-------|--------|
 | 01 | Two Sum | Array, HashMap | Completed |
-| 02 | Coming Soon | - | Pending |
+| 02 | Palindrome Number | Mathematics | Completed |
 | 03 | Coming Soon | - | Pending |
 
 ## Language
