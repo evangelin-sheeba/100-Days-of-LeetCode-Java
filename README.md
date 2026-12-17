@@ -19,7 +19,7 @@ using Java to improve my problem-solving skills.
 |-----|---------|-------|--------|
 | 01 | Two Sum | Array, HashMap | Completed |
 | 02 | Palindrome Number | Mathematics | Completed |
-| 03 | Coming Soon | - | Pending |
+| 03 | Remove Duplicates from Sorted Array | Arrays,Two Pointers | Completed |
 
 ## Language
 Java
